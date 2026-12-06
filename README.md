@@ -74,6 +74,7 @@
 | 45 | [Богатые на А среди М](algorithms/Task45.kt) | охранник + счётчик слова + общий счётчик |
 | 46 | [Взрослые коты](algorithms/Task46.kt) | Map + счётчик |
 | 47 | [Самый старший кот](algorithms/Task47.kt) | Map + рекорд с именем |
+| 48 | [Счётчик букв](algorithms/Task48.kt) | mutableMapOf + getOrDefault |
 
 ## Как запустить
 
