@@ -77,6 +77,7 @@
 | 48 | [Счётчик букв](algorithms/Task48.kt) | mutableMapOf + getOrDefault |
 | 49 | [Самая частая буква](algorithms/Task49.kt) | блокнот + чемпион |
 | 50 | [Анаграммы](algorithms/Task50.kt) | два блокнота + == |
+| 51 | [Счётчик слов](algorithms/Task51.kt) | split + блокнот слов |
 
 ## Как запустить
 
